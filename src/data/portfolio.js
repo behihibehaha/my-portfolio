@@ -1,0 +1,38 @@
+export const portfolioData = [
+  {
+    id: 1,
+    title: 'IoT System Platform',
+    category: 'Enterprise',
+    description: 'Large-scale IoT system platform for Japanese enterprise clients. Managed communication between stakeholders and development teams for connected device management and monitoring.',
+    technologies: ['IoT', 'Cloud', 'API Integration', 'Japanese Documentation'],
+    role: 'Bridge System Engineer',
+    color: '#ff6b6b',
+  },
+  {
+    id: 2,
+    title: 'CRM Platform',
+    category: 'Business',
+    description: 'Customer Relationship Management platform for enterprise clients. Facilitated requirement gathering and specification translation between Japanese clients and Vietnam development team.',
+    technologies: ['CRM', 'Web Application', 'Database', 'REST API'],
+    role: 'Senior IT Comtor',
+    color: '#4ecdc4',
+  },
+  {
+    id: 3,
+    title: 'Enterprise Internal System',
+    category: 'Enterprise',
+    description: 'Internal management system for a Japanese corporation. Led communication for employee management, shift scheduling, and payroll processing features.',
+    technologies: ['HR Tech', 'Enterprise', 'System Design', 'QA'],
+    role: 'BrSE / PM',
+    color: '#45b7d1',
+  },
+  {
+    id: 4,
+    title: 'Mobile Application Project',
+    category: 'Mobile',
+    description: 'Mobile application development project where I gathered business requirements, facilitated dev-test communication, and verified development outputs for quality assurance.',
+    technologies: ['Mobile', 'Requirements Analysis', 'Testing', 'Postman'],
+    role: 'IT Comtor / QA',
+    color: '#96ceb4',
+  },
+];

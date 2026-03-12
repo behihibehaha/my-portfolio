@@ -1,0 +1,281 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "experience": "Experience",
+    "portfolio": "Portfolio",
+    "journey": "Journey",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Open to new opportunities",
+    "greeting": "Hi, I'm",
+    "name": "Dang Bao Trung",
+    "title": "Bridge System Engineer / Technical Business Analyst",
+    "tagline": "Bridging Japanese clients and development teams with multilingual expertise and technical understanding. Based in Hanoi with 12+ years of experience in Japan.",
+    "viewPortfolio": "View Portfolio",
+    "contactMe": "Contact Me",
+    "scrollDown": "Scroll Down"
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "A multilingual IT professional bridging cultures and technologies",
+    "role": "BrSE",
+    "stats": {
+      "yearsInIT": "Years in IT",
+      "yearsInJapan": "Years in Japan",
+      "japaneseLevel": "Japanese Level",
+      "activeProjects": "Active Projects"
+    },
+    "heading": "Bridge System Engineer based in Hanoi",
+    "p1": "With over 12 years of living and working experience in Tokyo, Japan, I specialize in bridging communication between Japanese clients and development teams. My unique combination of IT knowledge, native-level Japanese, and cross-cultural understanding enables me to deliver seamless collaboration on complex projects.",
+    "p2": "Currently managing 4 active projects involving IoT systems, CRM platforms, and enterprise solutions. I hold an Information Technology Passport issued by Japan and am passionate about continuous learning — currently advancing my Chinese language skills for broader international reach.",
+    "langTitle": "Language Proficiency",
+    "languages": {
+      "ja": { "name": "Japanese", "level": "Native-level (N1 equivalent)" },
+      "vi": { "name": "Vietnamese", "level": "Native" },
+      "en": { "name": "English", "level": "Fluent" },
+      "zh": { "name": "Chinese", "level": "Intermediate (HSK3)" }
+    },
+    "strengths": [
+      "Cross-cultural Communication",
+      "Requirements Analysis",
+      "Project Management",
+      "Technical Documentation",
+      "Quality Assurance",
+      "Team Mentorship"
+    ]
+  },
+  "skills": {
+    "title": "Skills & Expertise",
+    "subtitle": "Click on any skill to see what I can do",
+    "clickDetails": "Click to view details →",
+    "whatICanDo": "What I Can Do",
+    "categories": {
+      "prog": {
+        "title": "Programming & Web Basics",
+        "desc": "Foundational coding knowledge for system analysis and team communication",
+        "details": [
+          "Basic coding ability in Java, HTML, CSS, and JavaScript",
+          "Understanding system behavior and architecture",
+          "Supporting communication with development teams",
+          "Reading and reviewing technical code documentation"
+        ]
+      },
+      "db": {
+        "title": "Database Management",
+        "desc": "SQL expertise for data verification and investigation",
+        "details": [
+          "Read, analyze, and write SQL queries",
+          "Data verification and integrity checking",
+          "Issue investigation through database analysis",
+          "Database schema understanding"
+        ]
+      },
+      "qa": {
+        "title": "API Testing & QA",
+        "desc": "API testing and quality assurance using modern tools",
+        "details": [
+          "Experience using Postman to test APIs",
+          "Verify API responses and data integrity",
+          "Support developers during debugging and integration",
+          "Quality assurance on UAT and Production environments"
+        ]
+      },
+      "ai": {
+        "title": "AI Tools for Productivity",
+        "desc": "Leveraging AI assistants to enhance workflow efficiency",
+        "details": [
+          "Utilize ChatGPT and AI assistants for documentation",
+          "Requirement analysis with AI support",
+          "Problem solving enhanced by AI tools",
+          "Improved productivity in technical writing"
+        ]
+      },
+      "aws": {
+        "title": "AWS (Basic Knowledge)",
+        "desc": "Cloud concepts and system architecture awareness",
+        "details": [
+          "Basic understanding of AWS services",
+          "Cloud-based development environment awareness",
+          "System architecture understanding",
+          "Cloud deployment concepts"
+        ]
+      },
+      "lang": {
+        "title": "Multilingual Communication",
+        "desc": "Bridge communication across cultures and languages",
+        "details": [
+          "Native-level Japanese (equivalent to JLPT N1)",
+          "JLPT N2 certified with 12+ years in Tokyo",
+          "Fluent English for international environments",
+          "Intermediate Chinese (HSK3, studying for HSK4)",
+          "Vietnamese (native)"
+        ]
+      },
+      "doc": {
+        "title": "Documentation & Project Management",
+        "desc": "Technical documentation and cross-team coordination",
+        "details": [
+          "Create and review technical documentation",
+          "Bridge Japanese clients and development teams",
+          "Basic Design document writing",
+          "Understand software development life cycle (Agile, Scrum)",
+          "Quick business requirement analysis"
+        ]
+      }
+    }
+  },
+  "experience": {
+    "title": "Work Experience",
+    "subtitle": "My professional journey in the IT industry",
+    "items": [
+      {
+        "period": "May 2025 – Present",
+        "title": "Senior IT Comtor / Bridge System Engineer",
+        "company": "Current Company",
+        "description": "Acting as the main communication bridge between Japanese clients and development teams while supporting project management and business development.",
+        "responsibilities": [
+          "Main Japanese-facing IT Comtor for 4 projects (~20 members each)",
+          "Projects involving IoT systems, CRM platforms, and enterprise internal systems",
+          "Transfer business requirements and technical specifications from clients to dev team",
+          "Facilitate discussions between stakeholders, developers, and QA teams",
+          "Acting as Project Manager for a team of 7 members",
+          "Review and audit project documents before submitting to customers",
+          "Verify system behavior on UAT and Production environments",
+          "Support pre-sales activities and maintain client relationships",
+          "Mentor and onboard new members on project workflow and Japanese communication"
+        ],
+        "tags": ["BrSE", "Project Management", "IoT", "CRM", "QA", "Mentorship"]
+      },
+      {
+        "period": "Oct 2019 – Apr 2024",
+        "title": "IT Comtor – Mobile Sales & Repair Company",
+        "company": "Mobile Sales & Repair Company",
+        "description": "Gathered business requirements from customers, worked closely with dev and test teams, and verified development outputs.",
+        "responsibilities": [
+          "Gather and elicit business requirements from customers and stakeholders",
+          "Work closely with dev team and test team to transfer requirements",
+          "Verify and test the output done by the development team",
+          "Bridge communication between customers and technical teams",
+          "Explain repair process and costs clearly to customers",
+          "Solve complaints and provide professional service"
+        ],
+        "tags": ["IT Comtor", "Requirements", "QA", "Customer Service"]
+      },
+      {
+        "period": "Apr 2017 – Sep 2019",
+        "title": "Restaurant Manager",
+        "company": "Restaurant in Tokyo",
+        "description": "Managed daily operations and supervised a team of 15 staff members.",
+        "responsibilities": [
+          "Managed daily operations and supervised 15 staff members",
+          "Implemented work plans to improve service efficiency",
+          "Created marketing plans and promotions to increase sales",
+          "Built strong regular customer relationships",
+          "Coordinated with other branches for consistent business goals"
+        ],
+        "tags": ["Management", "Leadership", "Marketing", "Operations"]
+      }
+    ]
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "subtitle": "Highlighted projects I've contributed to as a Bridge System Engineer",
+    "viewDetails": "View Details",
+    "items": [
+      {
+        "title": "IoT System Platform",
+        "category": "Enterprise",
+        "description": "Large-scale IoT system platform for Japanese enterprise clients. Managed communication between stakeholders and development teams for connected device management and monitoring.",
+        "technologies": ["IoT", "Cloud", "API Integration", "Japanese Documentation"],
+        "role": "Bridge System Engineer"
+      },
+      {
+        "title": "CRM Platform",
+        "category": "Business",
+        "description": "Customer Relationship Management platform for enterprise clients. Facilitated requirement gathering and specification translation between Japanese clients and Vietnam development team.",
+        "technologies": ["CRM", "Web Application", "Database", "REST API"],
+        "role": "Senior IT Comtor"
+      },
+      {
+        "title": "Enterprise Internal System",
+        "category": "Enterprise",
+        "description": "Internal management system for a Japanese corporation. Led communication for employee management, shift scheduling, and payroll processing features.",
+        "technologies": ["HR Tech", "Enterprise", "System Design", "QA"],
+        "role": "BrSE / PM"
+      },
+      {
+        "title": "Mobile Application Project",
+        "category": "Mobile",
+        "description": "Mobile application development project where I gathered business requirements, facilitated dev-test communication, and verified development outputs for quality assurance.",
+        "technologies": ["Mobile", "Requirements Analysis", "Testing", "Postman"],
+        "role": "IT Comtor / QA"
+      }
+    ]
+  },
+  "journey": {
+    "title": "Professional Journey",
+    "subtitle": "From Japan to Vietnam — my career path and growth",
+    "items": [
+      {
+        "year": "2015",
+        "title": "Arrived in Japan",
+        "description": "Started academic journey at Tokyo International Business University"
+      },
+      {
+        "year": "2017",
+        "title": "Restaurant Manager",
+        "description": "Led a team of 15 staff members, developed management and leadership skills"
+      },
+      {
+        "year": "2019",
+        "title": "IT Comtor",
+        "description": "Transitioned into IT industry, bridging customers and development teams"
+      },
+      {
+        "year": "2024",
+        "title": "IT Passport Certified",
+        "description": "Earned Information Technology Passport issued by Japan"
+      },
+      {
+        "year": "2025",
+        "title": "Senior BrSE",
+        "description": "Promoted to Senior IT Comtor / Bridge System Engineer, managing multiple projects"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Let's discuss how I can contribute to your team",
+    "heading": "Let's work together",
+    "desc": "I'm always open to discussing new opportunities, projects, or partnerships. Whether you need a Bridge System Engineer, IT Comtor, or technical business analyst — feel free to reach out!",
+    "info": {
+      "email": "Email",
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "location": "Location",
+      "locationValue": "My Dinh, Hanoi, Vietnam",
+      "connectLinkedin": "Connect on LinkedIn",
+      "viewGithub": "View on GitHub"
+    },
+    "downloadCV": "Download CV",
+    "formTitle": "Send a message",
+    "form": {
+      "name": "Your Name",
+      "namePlaceholder": "John Doe",
+      "email": "Email Address",
+      "emailPlaceholder": "john@example.com",
+      "message": "Message",
+      "messagePlaceholder": "Tell me about your project or opportunity...",
+      "submit": "Send Message"
+    },
+    "alertMessage": "Thank you for your message! I will get back to you soon."
+  },
+  "footer": {
+    "role": "Bridge System Engineer & Technical Business Analyst",
+    "rights": "All rights reserved.",
+    "madeWith": "Made with"
+  }
+}

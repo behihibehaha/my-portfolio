@@ -1,0 +1,281 @@
+{
+  "nav": {
+    "home": "Trang Chủ",
+    "about": "Giới Thiệu",
+    "skills": "Kỹ Năng",
+    "experience": "Kinh Nghiệm",
+    "portfolio": "Dự Án",
+    "journey": "Hành Trình",
+    "contact": "Liên Hệ"
+  },
+  "hero": {
+    "badge": "Sẵn sàng cho cơ hội mới",
+    "greeting": "Xin chào, tôi là",
+    "name": "Đặng Bảo Trung",
+    "title": "Kỹ sư Cầu nối (BrSE) / Chuyên viên Phân tích Nghiệp vụ (BA)",
+    "tagline": "Kết nối khách hàng Nhật Bản và đội ngũ phát triển với chuyên môn đa ngôn ngữ và sự am hiểu kỹ thuật. Làm việc tại Hà Nội với hơn 12 năm kinh nghiệm tại Nhật Bản.",
+    "viewPortfolio": "Xem Dự Án",
+    "contactMe": "Liên Hệ Ngay",
+    "scrollDown": "Cuộn Xuống"
+  },
+  "about": {
+    "title": "Giới Thiệu",
+    "subtitle": "Chuyên gia CNTT đa ngôn ngữ kết nối văn hóa và công nghệ",
+    "role": "BrSE",
+    "stats": {
+      "yearsInIT": "Năm trong ngành IT",
+      "yearsInJapan": "Năm tại Nhật Bản",
+      "japaneseLevel": "Trình độ tiếng Nhật",
+      "activeProjects": "Dự án đang chạy"
+    },
+    "heading": "Kỹ sư Cầu nối (BrSE) làm việc tại Hà Nội",
+    "p1": "Với hơn 12 năm sống và làm việc tại Tokyo, Nhật Bản, tôi chuyên làm cầu nối giao tiếp giữa khách hàng Nhật Bản và đội ngũ phát triển. Sự kết hợp giữa kiến thức CNTT, tiếng Nhật cấp độ bản xứ và sự hiểu biết đa văn hóa giúp tôi mang lại sự hợp tác liền mạch trong các dự án phức tạp.",
+    "p2": "Hiện đang quản lý 4 dự án liên quan đến hệ thống IoT, nền tảng CRM và giải pháp doanh nghiệp. Tôi có Bằng cấp Công nghệ Thông tin (IT Passport) do Nhật Bản cấp và luôn khao khát học hỏi — hiện đang nâng cao kỹ năng tiếng Trung để mở rộng phạm vi quốc tế.",
+    "langTitle": "Trình độ Ngoại ngữ",
+    "languages": {
+      "ja": { "name": "Tiếng Nhật", "level": "Tương đương bản xứ (N1)" },
+      "vi": { "name": "Tiếng Việt", "level": "Bản xứ" },
+      "en": { "name": "Tiếng Anh", "level": "Thành thạo" },
+      "zh": { "name": "Tiếng Trung", "level": "Trung cấp (HSK3)" }
+    },
+    "strengths": [
+      "Giao tiếp Đa văn hóa",
+      "Phân tích Yêu cầu",
+      "Quản lý Dự án",
+      "Tài liệu Kỹ thuật",
+      "Đảm bảo Chất lượng (QA)",
+      "Cố vấn & Đào tạo"
+    ]
+  },
+  "skills": {
+    "title": "Kỹ Năng & Chuyên Môn",
+    "subtitle": "Nhấn vào bất kỳ kỹ năng nào để xem chi tiết",
+    "clickDetails": "Nhấn để xem chi tiết →",
+    "whatICanDo": "Những Gì Tôi Có Thể Làm",
+    "categories": {
+      "prog": {
+        "title": "Lập trình & Nền tảng Web",
+        "desc": "Kiến thức máy tính cơ bản hỗ trợ phân tích hệ thống và giao tiếp",
+        "details": [
+          "Khả năng lập trình cơ bản với Java, HTML, CSS, và JavaScript",
+          "Hiểu biết về kiến trúc và hành vi hệ thống",
+          "Hỗ trợ giao tiếp mượt mà với đội ngũ phát triển",
+          "Đọc, hiểu và đánh giá tài liệu mã nguồn (code document)"
+        ]
+      },
+      "db": {
+        "title": "Quản trị Cơ sở Dữ liệu",
+        "desc": "Chuyên môn SQL để kiểm tra dữ liệu và điều tra lỗi",
+        "details": [
+          "Đọc, phân tích và viết truy vấn SQL",
+          "Kiểm tra và xác minh tính toàn vẹn của dữ liệu",
+          "Điều tra lỗi hệ thống thông qua việc phân tích DB",
+          "Hiểu biết về cấu trúc cơ sở dữ liệu (Schema)"
+        ]
+      },
+      "qa": {
+        "title": "Kiểm thử API & QA",
+        "desc": "Kiểm thử API và đảm bảo chất lượng với các công cụ hiện đại",
+        "details": [
+          "Kinh nghiệm sử dụng Postman kiểm thử API",
+          "Xác minh phản hồi API và dữ liệu",
+          "Hỗ trợ developer debug và tích hợp",
+          "Đảm bảo chất lượng (QA) trên môi trường UAT và Production"
+        ]
+      },
+      "ai": {
+        "title": "Công cụ AI",
+        "desc": "Sử dụng trợ lý AI để nâng cao hiệu suất công việc",
+        "details": [
+          "Sử dụng ChatGPT và các AI khác viết tài liệu",
+          "Phân tích yêu cầu có sự hỗ trợ của AI",
+          "Nâng cao khả năng giải quyết vấn đề bằng AI",
+          "Cải thiện năng suất trong việc viết tài liệu kỹ thuật"
+        ]
+      },
+      "aws": {
+        "title": "AWS (Kiến thức cơ bản)",
+        "desc": "Nhận thức về đám mây điện toán và kiến trúc hệ thống",
+        "details": [
+          "Hiểu biết cơ bản về các dịch vụ AWS",
+          "Nhận thức môi trường phát triển dựa trên Cloud",
+          "Hiểu biết về cơ sở hạ tầng hệ thống",
+          "Các khái niệm triển khai ứng dụng trên Cloud"
+        ]
+      },
+      "lang": {
+        "title": "Giao tiếp Đa Ngôn Ngữ",
+        "desc": "Cầu nối giao tiếp xuyên suốt các nền văn hóa",
+        "details": [
+          "Tiếng Nhật lưu loát như người bản xứ (tương đương JLPT N1)",
+          "Bằng JLPT N2 với hơn 12 năm sống tại Tokyo",
+          "Tiếng Anh thành thạo cho môi trường quốc tế",
+          "Tiếng Trung trung cấp (HSK3, đang ôn thi HSK4)",
+          "Tiếng Việt bản xứ"
+        ]
+      },
+      "doc": {
+        "title": "Tài liệu & Quản lý Dự án",
+        "desc": "Tài liệu kỹ thuật và điều phối các nhóm chéo",
+        "details": [
+          "Tạo và review tài liệu kỹ thuật",
+          "Kết nối khách hàng Nhật và team phát triển",
+          "Viết tài liệu Thiết kế Cơ bản (Basic Design)",
+          "Hiểu vòng đời phát triển phần mềm (Agile, Scrum)",
+          "Nắm bắt nhanh các yêu cầu nghiệp vụ từ khách hàng"
+        ]
+      }
+    }
+  },
+  "experience": {
+    "title": "Kinh Nghiệm Làm Việc",
+    "subtitle": "Hành trình sự nghiệp trong ngành Công nghệ Thông tin",
+    "items": [
+      {
+        "period": "Tháng 5/2025 – Hiện tại",
+        "title": "Senior IT Comtor / Kỹ sư Cầu nối (BrSE)",
+        "company": "Công ty Hiện tại",
+        "description": "Đóng vai trò là cầu nối liên lạc chính giữa khách hàng Nhật Bản và đội ngũ phát triển đồng thời hỗ trợ quản lý dự án và phát triển kinh doanh.",
+        "responsibilities": [
+          "Là IT Comtor chính cho 4 dự án tiếng Nhật (khoảng 20 thành viên/dự án)",
+          "Tham gia các dự án hệ thống IoT, nền tảng CRM và hệ thống nội bộ doanh nghiệp",
+          "Chuyển giao yêu cầu nghiệp vụ và tài liệu kỹ thuật từ khách hàng sang dev team",
+          "Điều phối thảo luận giữa các bên liên quan, developer và đội QA",
+          "Đóng vai trò Quản lý Dự án (PM) cho một đội 7 người",
+          "Review và kiểm tra tài liệu dự án trước khi gửi khách hàng",
+          "Kiểm tra hành vi hệ thống trên môi trường UAT và Production",
+          "Hỗ trợ các hoạt động Pre-sales và duy trì quan hệ khách hàng",
+          "Hướng dẫn (Mentor) nhân sự mới về quy trình dự án và giao tiếp tiếng Nhật"
+        ],
+        "tags": ["BrSE", "Quản lý Dự án", "IoT", "CRM", "QA", "Hướng dẫn"]
+      },
+      {
+        "period": "Tháng 10/2019 – Tháng 4/2024",
+        "title": "IT Comtor – Công ty Bán hàng & Sửa chữa Di động",
+        "company": "Công ty Bán hàng & Sửa chữa Di động",
+        "description": "Thu thập yêu cầu nghiệp vụ từ khách hàng, làm việc chặt chẽ với team dev và team test để xác minh các sản phẩm đầu ra.",
+        "responsibilities": [
+          "Thu thập và phân tích yêu cầu từ khách hàng và các bên liên quan",
+          "Làm việc chặt chẽ với team dev cùng team test để chuyển giao yêu cầu",
+          "Xác minh và kiểm thử (QA) kết quả từ đội phát triển",
+          "Cầu nối giao tiếp giữa khách hàng và các nhóm kỹ thuật",
+          "Giải thích quy trình sửa chữa và chi phí rõ ràng cho khách hàng",
+          "Giải quyết khiếu nại và cung cấp dịch vụ chuyên nghiệp"
+        ],
+        "tags": ["IT Comtor", "Phân tích Yêu cầu", "QA", "Chăm sóc Khách hàng"]
+      },
+      {
+        "period": "Tháng 4/2017 – Tháng 9/2019",
+        "title": "Quản lý Nhà hàng",
+        "company": "Nhà hàng tại Tokyo",
+        "description": "Quản lý hoạt động hàng ngày và giám sát đội ngũ 15 nhân viên.",
+        "responsibilities": [
+          "Quản lý hoạt động hàng ngày và giám sát 15 nhân viên",
+          "Thực hiện các kế hoạch công việc để cải thiện hiệu quả dịch vụ",
+          "Tạo các kế hoạch tiếp thị và khuyến mãi để tăng doanh số",
+          "Xây dựng mối quan hệ bền chặt với khách hàng thường xuyên",
+          "Phối hợp với các chi nhánh khác để thống nhất mục tiêu kinh doanh"
+        ],
+        "tags": ["Quản lý", "Lãnh đạo", "Tiếp thị", "Vận hành"]
+      }
+    ]
+  },
+  "portfolio": {
+    "title": "Dự Án Điển Hình",
+    "subtitle": "Các dự án nổi bật tôi đã đóng góp với vai trò Kỹ sư Cầu nối",
+    "viewDetails": "Xem Chi Tiết",
+    "items": [
+      {
+        "title": "Nền tảng Hệ thống IoT",
+        "category": "Doanh nghiệp lớn",
+        "description": "Nền tảng hệ thống IoT quy mô lớn cho khách hàng doanh nghiệp Nhật Bản. Quản lý liên lạc giữa các bên liên quan và đội dev về các tính năng giám sát quản lý thiết bị được kết nối.",
+        "technologies": ["IoT", "Cloud", "Tích hợp API", "Tài liệu tiếng Nhật"],
+        "role": "Kỹ sư Cầu nối (BrSE)"
+      },
+      {
+        "title": "Hệ thống CRM",
+        "category": "Doanh nghiệp",
+        "description": "Nền tảng Quản trị Quan hệ Khách hàng (CRM) cho đối tác lớn. Trực tiếp thu thập yêu cầu và phân tích thông số kỹ thuật giữa khách hàng Nhật và đội dev tại Việt Nam.",
+        "technologies": ["CRM", "Ứng dụng Web", "Cơ sở Dữ liệu", "REST API"],
+        "role": "Senior IT Comtor"
+      },
+      {
+        "title": "Hệ thống Quản lý Nội bộ Doanh nghiệp",
+        "category": "Doanh nghiệp",
+        "description": "Hệ thống quản lý nội bộ cho một tập đoàn Nhật Bản. Dẫn dắt giao tiếp về quản lý nhân viên, xếp lịch làm việc và các tính năng xử lý bảng lương, chấm công.",
+        "technologies": ["HR Tech", "Enterprise", "Thiết kế Hệ thống", "QA"],
+        "role": "BrSE / PM"
+      },
+      {
+        "title": "Dự án Ứng dụng Di động",
+        "category": "Mobile",
+        "description": "Dự án ứng dụng di động nơi tôi thu thập các yêu cầu kinh doanh, trao đổi với dev-test và xác minh output của quá trình phát triển để đảm bảo chất lượng (QA).",
+        "technologies": ["Mobile", "Phân tích Yêu cầu", "Kiểm thử", "Postman"],
+        "role": "IT Comtor / QA"
+      }
+    ]
+  },
+  "journey": {
+    "title": "Hành Trình Sự Nghiệp",
+    "subtitle": "Từ Nhật Bản đến Việt Nam — chặng đường phát triển",
+    "items": [
+      {
+        "year": "2015",
+        "title": "Đến Nhật Bản",
+        "description": "Bắt đầu hành trình học tập tại Đại học Kinh doanh Quốc tế Tokyo"
+      },
+      {
+        "year": "2017",
+        "title": "Quản lý Nhà hàng",
+        "description": "Quản lý đội ngũ 15 nhân viên, phát triển kỹ năng quản lý và lãnh đạo"
+      },
+      {
+        "year": "2019",
+        "title": "IT Comtor",
+        "description": "Chuyển bước chân vào ngành CNTT, kết nối khách hàng và nhóm phát triển"
+      },
+      {
+        "year": "2024",
+        "title": "Chứng chỉ IT Passport",
+        "description": "Đạt được chứng chỉ Công nghệ Thông tin do Cơ quan Nhật Bản cấp"
+      },
+      {
+        "year": "2025",
+        "title": "Senior BrSE",
+        "description": "Trở thành Chuyên viên IT Comtor Cao cấp / Kỹ sư Cầu nối, quản lý đa dự án"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Liên Hệ Ngay",
+    "subtitle": "Hãy thảo luận về cách tôi có thể đóng góp cho team của bạn",
+    "heading": "Hợp tác cùng nhau",
+    "desc": "Tôi luôn cởi mở để thảo luận về các cơ hội, dự án, hoặc sự hợp tác mới. Dù bạn cần một Kỹ sư Cầu nối (BrSE), Biên phiên dịch viên (IT Comtor) hay một BA kỹ thuật — hãy liên hệ với tôi!",
+    "info": {
+      "email": "Email",
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "location": "Địa chỉ",
+      "locationValue": "Mỹ Đình, Hà Nội, Việt Nam",
+      "connectLinkedin": "Kết nối trên LinkedIn",
+      "viewGithub": "Xem tài khoản GitHub"
+    },
+    "downloadCV": "Tải CV",
+    "formTitle": "Gửi tin nhắn",
+    "form": {
+      "name": "Tên của bạn",
+      "namePlaceholder": "Nguyễn Văn A",
+      "email": "Địa chỉ Email",
+      "emailPlaceholder": "nguyenvana@example.com",
+      "message": "Nội dung lời nhắn",
+      "messagePlaceholder": "Hãy cho tôi biết về dự án hoặc cơ hội của bạn...",
+      "submit": "Gửi Tin Nhắn"
+    },
+    "alertMessage": "Cảm ơn bạn đã gửi tin nhắn! Tôi sẽ phản hồi lại bạn sớm nhất có thể."
+  },
+  "footer": {
+    "role": "Kỹ sư Cầu nối (BrSE) & Phân tích Nghiệp vụ (BA)",
+    "rights": "Bảo lưu mọi quyền.",
+    "madeWith": "Được làm bằng"
+  }
+}
